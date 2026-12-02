@@ -853,12 +853,12 @@
     },
     "2026-12-02|pair=4|week=every": {
       "uid": "b932ccd1745e419cdd3c98867af8d231@guap-calendar-sync",
-      "status": "managed",
+      "status": "deleted_by_user",
       "managed_fingerprint": "a4af5de50310f2994530e9ae63f5510be69d3707b8d61593f236fc2df56f9085"
     },
     "2026-12-02|pair=5|week=every": {
       "uid": "e44714eb7f9380b0b8e852f75c60b77f@guap-calendar-sync",
-      "status": "managed",
+      "status": "deleted_by_user",
       "managed_fingerprint": "bba30807abc38a9dc88c388bc1566c4afe9cf2d5be5422bbf749e18c2cdba342"
     },
     "2026-12-03|pair=1|week=lower": {
@@ -873,12 +873,12 @@
     },
     "2026-12-03|pair=4|week=every": {
       "uid": "a71d66ee2dd9d90d122045e3253d853b@guap-calendar-sync",
-      "status": "managed",
+      "status": "deleted_by_user",
       "managed_fingerprint": "a4d6e6a57e3bce35245d53db4e4611a803617c45f51068c03834d8698d9f6fbf"
     },
     "2026-12-03|pair=5|week=every": {
       "uid": "7c63b658f086df60cc1c2f3dd09fa49f@guap-calendar-sync",
-      "status": "managed",
+      "status": "deleted_by_user",
       "managed_fingerprint": "c6ac843187c8852c099ab4592c475f83b55e21a9876bf3bc9f5d57c6909df092"
     },
     "2026-12-05|pair=3|week=lower": {
