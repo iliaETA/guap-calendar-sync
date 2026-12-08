@@ -913,7 +913,7 @@
     },
     "2026-12-08|pair=3|week=every": {
       "uid": "31ab169e7704d421def281d0935d579b@guap-calendar-sync",
-      "status": "managed",
+      "status": "deleted_by_user",
       "managed_fingerprint": "2ca5d42d4a091b5fa695b9abd39782f54c3f9a7cf47e777b45993ae3efb700ca"
     },
     "2026-12-08|pair=4|week=upper": {
