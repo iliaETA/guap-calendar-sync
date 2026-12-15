@@ -968,7 +968,7 @@
     },
     "2026-12-15|pair=3|week=every": {
       "uid": "86e4886a82ec4b85e1e0b803edb3f343@guap-calendar-sync",
-      "status": "managed",
+      "status": "deleted_by_user",
       "managed_fingerprint": "de2eeb9b77d80571989f906afdb4659b255d87b992d6239032b409d7ee88f76c"
     },
     "2026-12-15|pair=4|week=lower": {
@@ -978,7 +978,7 @@
     },
     "2026-12-15|pair=5|week=every": {
       "uid": "4fafab3d179235ff55f873459df45912@guap-calendar-sync",
-      "status": "managed",
+      "status": "deleted_by_user",
       "managed_fingerprint": "a8aa003a93242635461dea5b56e3ea2fab753999ffba905c30f91037ba14bbcf"
     },
     "2026-12-16|pair=4|week=every": {
