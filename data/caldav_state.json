@@ -1033,12 +1033,12 @@
     },
     "2026-12-21|pair=3|week=upper": {
       "uid": "3af12e496cec1d19bca2ee1db8695d7f@guap-calendar-sync",
-      "status": "managed",
+      "status": "deleted_by_user",
       "managed_fingerprint": "2285c14f609fa71f309558e5f28f76238adf817b78a64ab36178eee88a3dab2d"
     },
     "2026-12-21|pair=4|week=upper": {
       "uid": "48ae4656b088f5d39ea54a986f88f82a@guap-calendar-sync",
-      "status": "managed",
+      "status": "deleted_by_user",
       "managed_fingerprint": "87287d5f7fb880ddf8aada92f3a8592bd064d2e2ee1a8ac3e3fe72f1878c5241"
     },
     "2026-12-22|pair=3|week=every": {
